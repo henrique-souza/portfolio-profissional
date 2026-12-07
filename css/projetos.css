@@ -1,0 +1,78 @@
+.cabecalho-projetos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cabecalho-projetos p {
+  max-width: 58ch;
+}
+
+#painel-projetos {
+  margin-block: 1.5rem;
+}
+
+#painel-projetos label {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--cor-titulo);
+  font-weight: 600;
+}
+
+#filtro-projetos {
+  display: block;
+  width: min(100%, 30rem);
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--cor-texto);
+  border-radius: 8px;
+  background: var(--cor-superficie);
+  color: var(--cor-titulo);
+  font: inherit;
+}
+
+#status-projetos {
+  margin-top: 0.75rem;
+}
+
+#tentar-projetos:not([hidden]) {
+  margin-top: 0.75rem;
+  cursor: pointer;
+}
+
+#tentar-projetos[hidden] {
+  display: none;
+}
+
+#lista-projetos {
+  align-items: stretch;
+}
+
+.cartao-github {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: var(--espaco-cartao);
+  overflow-wrap: anywhere;
+}
+
+.cartao-github h3 {
+  margin-bottom: 0;
+}
+
+.cartao-github .linguagem-projeto {
+  color: var(--cor-titulo);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.cartao-github a {
+  align-self: flex-start;
+  margin-top: auto;
+  font-weight: 600;
+}
+
+#lista-projetos:not(:empty) {
+  margin-top: 1rem;
+}
