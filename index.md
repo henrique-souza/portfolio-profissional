@@ -292,7 +292,6 @@
         <div class="apresentacao-cep">
           <h2 id="titulo-cep">Consulta de CEP</h2>
           <p>Encontre o endereço de um CEP brasileiro na base do ViaCEP.</p>
-          <a href="paginas/como-funciona.html">Como a consulta usa API, HTTP e JSON</a>
         </div>
 
         <div class="painel-cep">

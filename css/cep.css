@@ -68,27 +68,6 @@
   overflow-wrap: anywhere;
 }
 
-.guia-cep {
-  max-width: 44rem;
-}
-
-.guia-cep section {
-  margin-top: 2.5rem;
-}
-
-.guia-cep p + p {
-  margin-top: 0.75rem;
-}
-
-.guia-cep pre {
-  margin-block: 1rem;
-  padding: 1rem;
-  overflow-x: auto;
-  background: var(--cor-titulo);
-  border-radius: 8px;
-  color: var(--cor-superficie);
-}
-
 @media (max-width: 800px) {
   .consulta-cep {
     grid-template-columns: 1fr;
