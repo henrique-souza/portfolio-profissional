@@ -69,9 +69,7 @@
         <div class="container destaque-conteudo">
           <div>
             <p class="etiqueta">Tecnologia, prática e aprendizado</p>
-            <h1 id="titulo-principal">
-              Henrique Souza<span>.</span>
-            </h1>
+            <h1 id="titulo-principal">Henrique Souza<span>.</span></h1>
             <p class="destaque-subtitulo">
               Desenvolvedor back-end e estudante de tecnologia
             </p>
@@ -118,20 +116,27 @@
           <p>
             Este portfólio começou como minha primeira página da disciplina,
             criada com HTML5. Na segunda entrega, usei CSS3 para adaptar o
-            layout a diferentes telas. Na terceira entrega, usei JavaScript
-            para validar o formulário de contato e contar os caracteres da
-            mensagem. Na quarta, conectei o portfólio ao ViaCEP para buscar
-            endereços brasileiros. Nesta versão, a API do GitHub carrega
-            meus repositórios públicos diretamente no portfólio.
+            layout a diferentes telas. Na terceira entrega, usei JavaScript para
+            validar o formulário de contato e contar os caracteres da mensagem.
+            Na quarta, conectei o portfólio ao ViaCEP para buscar endereços
+            brasileiros. Nesta versão, a API do GitHub carrega meus repositórios
+            públicos diretamente no portfólio.
           </p>
         </div>
       </section>
 
-      <section class="container secao" id="projetos" aria-labelledby="titulo-projetos">
+      <section
+        class="container secao"
+        id="projetos"
+        aria-labelledby="titulo-projetos"
+      >
         <div class="cabecalho-projetos">
           <div>
             <h2 id="titulo-projetos">Projetos no GitHub</h2>
-            <p>Explore meus repositórios públicos, dos atualizados mais recentemente aos mais antigos.</p>
+            <p>
+              Explore meus repositórios públicos, dos atualizados mais
+              recentemente aos mais antigos.
+            </p>
           </div>
           <a class="botao" href="https://github.com/henrique-souza">
             Abrir perfil no GitHub <span aria-hidden="true">↗</span>
@@ -140,12 +145,28 @@
 
         <div id="painel-projetos">
           <label for="filtro-projetos">Buscar projetos</label>
-          <input id="filtro-projetos" type="search" placeholder="Nome, descrição ou linguagem" disabled />
+          <input
+            id="filtro-projetos"
+            type="search"
+            placeholder="Nome, descrição ou linguagem"
+            disabled
+          />
         </div>
         <p id="status-projetos" role="status"></p>
-        <button id="tentar-projetos" class="botao" type="button" hidden>Tentar novamente</button>
-        <noscript><p>Ative o JavaScript para carregar e buscar os repositórios nesta página.</p></noscript>
-        <ul id="lista-projetos" class="cartoes" aria-label="Repositórios públicos"></ul>
+        <button id="tentar-projetos" class="botao" type="button" hidden>
+          Tentar novamente
+        </button>
+        <noscript
+          ><p>
+            Ative o JavaScript para carregar e buscar os repositórios nesta
+            página.
+          </p></noscript
+        >
+        <ul
+          id="lista-projetos"
+          class="cartoes"
+          aria-label="Repositórios públicos"
+        ></ul>
       </section>
 
       <section
@@ -317,11 +338,26 @@
           <section id="resultado-cep" aria-labelledby="titulo-endereco" hidden>
             <h3 id="titulo-endereco">Endereço encontrado</h3>
             <dl class="dados-cep">
-              <div><dt>CEP</dt><dd data-campo="cep"></dd></div>
-              <div><dt>Logradouro</dt><dd data-campo="logradouro"></dd></div>
-              <div><dt>Bairro</dt><dd data-campo="bairro"></dd></div>
-              <div><dt>Cidade</dt><dd data-campo="localidade"></dd></div>
-              <div><dt>Estado</dt><dd data-campo="estado"></dd></div>
+              <div>
+                <dt>CEP</dt>
+                <dd data-campo="cep"></dd>
+              </div>
+              <div>
+                <dt>Logradouro</dt>
+                <dd data-campo="logradouro"></dd>
+              </div>
+              <div>
+                <dt>Bairro</dt>
+                <dd data-campo="bairro"></dd>
+              </div>
+              <div>
+                <dt>Cidade</dt>
+                <dd data-campo="localidade"></dd>
+              </div>
+              <div>
+                <dt>Estado</dt>
+                <dd data-campo="estado"></dd>
+              </div>
             </dl>
           </section>
         </div>
@@ -332,7 +368,10 @@
         aria-labelledby="titulo-contato"
       >
         <h2 id="titulo-contato">Entre em contato</h2>
-        <p id="ajuda-contato" class="introducao-secao">Este formulário é uma demonstração acadêmica. A validação acontece no navegador e nenhum dado é enviado.</p>
+        <p id="ajuda-contato" class="introducao-secao">
+          Este formulário é uma demonstração acadêmica. A validação acontece no
+          navegador e nenhum dado é enviado.
+        </p>
         <form id="form-contato" method="post" aria-describedby="ajuda-contato">
           <div>
             <label for="nome">Nome</label>
